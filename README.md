@@ -1,6 +1,6 @@
 # Interview Practice
 
-LeetCode solutions, system design writeups, and AI-assisted work.
+LeetCode solutions, system design writeups, behavioral stories, and AI-assisted work.
 
 Each item is one folder. Writeups stay short enough to re-read before an interview. Code is the solution you would defend out loud.
 
@@ -10,6 +10,7 @@ Each item is one folder. Writeups stay short enough to re-read before an intervi
 | --- | --- | --- |
 | LeetCode | `leetcode/` | Problem, approach, complexity, code |
 | System design | `system-design/` | Requirements, API, data model, tradeoffs |
+| Behavioral | `behavioral/` | Question, story, and the line you want to land |
 | AI-assisted | `ai-assisted/` | Work done with an AI assistant, plus what you changed and how you checked it |
 
 ## Layout
@@ -20,6 +21,9 @@ leetcode/<number>-<slug>/
   solution.<ext>
 
 system-design/<topic>/
+  README.md
+
+behavioral/<slug>/
   README.md
 
 ai-assisted/<slug>/
@@ -47,6 +51,17 @@ ai-assisted/<slug>/
 - API and data model
 - Diagram or component list
 - Bottlenecks, failure modes, and the tradeoff you would name first
+
+## Behavioral
+
+`behavioral/<slug>/README.md`:
+
+- The question in the form an interviewer asks it
+- Story in situation, task, action, result — short enough to say in about two minutes
+- One concrete outcome (a number, a decision, or what changed)
+- The line you want to land, what you would cut if they interrupt, and which other questions this story also answers
+
+One story per folder. Slug is the story, not the question (`shipped-late-migration`, not `tell-me-about-a-time`).
 
 ## AI-assisted
 
