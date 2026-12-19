@@ -31,7 +31,7 @@ ai-assisted/<slug>/
   ...artifacts
 ```
 
-`<number>` is the LeetCode id when one exists (`1-two-sum`). Otherwise use a short slug.
+`<number>` is the LeetCode ID padded to at least four digits (`0001-two-sum`). Otherwise use a short slug.
 
 ## LeetCode
 
